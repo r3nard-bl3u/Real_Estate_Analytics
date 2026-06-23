@@ -95,7 +95,7 @@ Shows seasonal patterns and sales peaks.
 •	Strong Q4 performance
 
 2. Sales by Agent
-3. 
+ 
 Top performers include:
 
 •	Peterson — ₱1,057,400
@@ -106,8 +106,8 @@ Top performers include:
 
 •	Lang — ₱808,500
 
-5. Regional Sales Movement
-6. 
+3. Regional Sales Movement
+ 
 •	Central Region leads with ₱3.17M
 
 •	South County follows with ₱2.05M
